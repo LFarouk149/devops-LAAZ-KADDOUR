@@ -6,7 +6,7 @@ from cart import shipping, total
 
 ITEMS = {
     "Notebook": 4,
-    "Pen": 2,
+    "Pen": 3,
     "Backpack": 45,
     "Ruler": 3
 }
